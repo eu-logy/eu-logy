@@ -25,8 +25,8 @@ hidden? sorry not sorry. we block freely and use request blocking the most <br>
 i like to check peoples strawpages and rentries and stuff and if we are in your dni criteria or you make me uncomfortable you will get blocked in one way or another<br>
 we also chat block font users and spammers
 
-<img width="362" height="270" alt="tumblr_1e78a11c9906394cf935dc023bedd98a_05e89683_400" src="https://github.com/user-attachments/assets/ee94efb7-5598-40ac-8ded-db33b903029a" />
-
+<p align=center> <img width="362" height="270" alt="tumblr_1e78a11c9906394cf935dc023bedd98a_05e89683_400-ezgif com-optimize" src="https://github.com/user-attachments/assets/6dc91f17-3a6d-456b-8c36-eca2333fe549" />
+</p>
 
 <details>
   
