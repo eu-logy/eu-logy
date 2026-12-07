@@ -16,6 +16,7 @@
 
 FRESHLY 18!!!! in love with our boywife!!! <br>
 be direct if my gross-out jokes make you uncomfortable <br>
+[IMPORTANT](https://rentry.co/nakedbob) <br>
 im sometimes mean .. we try not 2 be but im super evil asf as hell . <br>
 if you like our interests and catch me at a gtc or a hangout we might be able to talk but im guacward .. <br>
 if u sign our ata or send a gimmick on straw im more likely to be friendly if we recognize u !! direct interaction is scary so things like atabook n strawpage are my best friends <br>
