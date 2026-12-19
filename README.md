@@ -23,6 +23,10 @@ dis a wip
  </tr>
 </table>
 
+<table align=center> 
+ <tr> <td> <img width="362" height="270" alt="mitzi" src="https://github.com/user-attachments/assets/6dc91f17-3a6d-456b-8c36-eca2333fe549"/> </td> </tr>
+</table>
+
 <br> <br> <br> <br>
 
 <details align="center">
@@ -60,5 +64,4 @@ https://github.com/user-attachments/assets/e9faf720-a981-46f7-b2f1-fb24b31ba7c6
 
 </details>
 
-<p align=center> <img width="362" height="270" alt="tumblr_1e78a11c9906394cf935dc023bedd98a_05e89683_400-ezgif com-optimize" src="https://github.com/user-attachments/assets/6dc91f17-3a6d-456b-8c36-eca2333fe549" />
-</p>
+
