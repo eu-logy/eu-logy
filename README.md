@@ -59,9 +59,15 @@ how it lowkey feels
 
 https://github.com/user-attachments/assets/e9faf720-a981-46f7-b2f1-fb24b31ba7c6
 
+<img width="88" height="31" alt="1707" src="https://github.com/user-attachments/assets/fdf18d28-c65b-4b7d-9728-2cbb17de2648" />
+<img width="88" height="31" alt="1699" src="https://github.com/user-attachments/assets/730eba62-371c-468c-88b0-c62d652c168e" />
+<img width="88" height="31" alt="1706" src="https://github.com/user-attachments/assets/e782843f-bac9-45f5-b6cb-c4b1cfa84a77" />
+<img width="88" height="31" alt="1714" src="https://github.com/user-attachments/assets/85a24fa4-6bec-482c-bfaa-865fdad7cc0f" />
+<img width="88" height="31" alt="1715" src="https://github.com/user-attachments/assets/f385d1ad-acf2-45aa-a604-75d0c1305231" />
+<img width="88" height="31" alt="1722" src="https://github.com/user-attachments/assets/9250480b-22b2-4361-ba48-0709cf03262d" />
+
 </details>
 
 
 </details>
-
 
