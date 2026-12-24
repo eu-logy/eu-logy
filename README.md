@@ -1,7 +1,7 @@
 <table align="center">
  <tr><td valign="center" rowspan="2" align="center">
 <img alt="king crimson" src="https://github.com/user-attachments/assets/e2dcb29a-8ab2-4b65-a0dd-588328f10e0b"/></td>
-  <td>hi i'm bruno or permian !!! we don't really care about pronouns anymore... <br> taken by our <a href="https://github.com/MetallicaInRisottosFoot">adorable butch husband</a> ~~! <br> i can be pretty mean or rude !!! also we block VERY freely !!! <br> <b>IF YOU MAKE FEMBOY JOKES I WILL BE MEAN TO YOU ABOUT IT <br> I'M TIRED OF IT</b> <- we are literally both FEMININE and a BOY <br> if you're hidden it's probably for dni list reasons or you're annoying </td></tr>
+  <td>hi i'm bruno or permian !!! we don't really care about pronouns anymore... <br> taken by our <a href="https://github.com/MetallicaInRisottosFoot">adorable butch husband</a> ~~! <br> <ins><strong>noshipper</strong></ins>, i hate hearing about your ships & we keep mine mostly private <br>i can be pretty mean or rude !!! also we block VERY freely !!! <br> <ins><b>IF YOU MAKE FEMBOY JOKES I WILL BE MEAN TO YOU ABOUT IT <br> I'M TIRED OF IT</b></ins> <- we are literally both FEMININE and a BOY <br> if you're hidden it's probably for dni list reasons or you're annoying </td></tr>
  <tr> <td> <details>
   
   <summary> click 4 my shiny buttons ! </summary>
